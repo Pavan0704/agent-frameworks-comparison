@@ -1,0 +1,22 @@
+[
+  {"id":"Q01","question":"How many volunteer researchers are there?"},
+  {"id":"Q02","question":"What are the field office opening days and hours?"},
+  {"id":"Q03","question":"What is the annual materials budget?"},
+  {"id":"Q04","question":"Who must approve equipment purchases above €600?"},
+  {"id":"Q05","question":"When and where is the spring workshop?"},
+  {"id":"Q06","question":"When does workshop registration close?"},
+  {"id":"Q07","question":"How many residents supported extending garden hours?"},
+  {"id":"Q08","question":"How many respondents opposed extending garden hours?"},
+  {"id":"Q09","question":"Can the survey results be generalized to all residents? Why?"},
+  {"id":"Q10","question":"What dates did the air-quality sensor study cover?"},
+  {"id":"Q11","question":"How many sensor locations were used?"},
+  {"id":"Q12","question":"When did the extended-hours trial begin?"},
+  {"id":"Q13","question":"Until what time does the trial allow weekday access?"},
+  {"id":"Q14","question":"Was East Library selected as the workshop venue?"},
+  {"id":"Q15","question":"How many residents in total supported or opposed the extension?"},
+  {"id":"Q16","question":"What fraction of survey respondents supported extending hours?"},
+  {"id":"Q17","question":"How many residents in the entire town support the extension?"},
+  {"id":"Q18","question":"Was a fourth air-quality sensor approved?"},
+  {"id":"Q19","question":"Compare the workshop registration deadline with the event date."},
+  {"id":"Q20","question":"Does the weekday trial change the field office's regular schedule?"}
+]

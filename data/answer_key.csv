@@ -1,0 +1,21 @@
+question_id,expected_answer_criteria,expected_evidence,category
+Q01,Identifies 12 volunteer researchers,OPS-01 Section 1,direct
+Q02,Tuesday through Saturday and 09:00 to 17:00 local,OPS-01 Section 1,direct
+Q03,Annual materials budget is EUR 4800,OPS-01 Section 2,direct
+Q04,Treasurer approval is required above EUR 600,OPS-01 Section 2,direct
+Q05,14 April at Riverside Hall,OPS-01 Section 3,direct
+Q06,Registration closes 1 April,OPS-01 Section 3,direct
+Q07,52 respondents supported the extension,MTH-02 Section 1,direct
+Q08,18 respondents opposed the extension,MTH-02 Section 1,direct
+Q09,No; volunteer opt-in sample and not random so not generalizable,MTH-02 Section 2,limitation
+Q10,2 May through 30 June,MTH-02 Section 3,direct
+Q11,Three locations,MTH-02 Section 3,direct
+Q12,Trial began 1 May,DEC-03 Section 1,direct
+Q13,Weekday access until 20:00,DEC-03 Section 1,direct
+Q14,No; East Library was rejected and Riverside Hall confirmed,DEC-03 Section 3,confusable
+Q15,70 respondents in total (52 supported plus 18 opposed),MTH-02 Section 1,multi-fact
+Q16,65 percent (52 of 80 respondents),MTH-02 Section 1,calculation
+Q17,Not stated; respondent sample cannot establish support across the entire town,MTH-02 Section 2,unanswerable
+Q18,No approval recorded; decision was postponed to next quarterly meeting,DEC-03 Section 2,unanswerable
+Q19,Deadline 1 April precedes 14 April workshop by 13 days,OPS-01 Section 3,comparison
+Q20,Whether garden trial changes office hours is not stated; the documents give separate schedules,OPS-01 Section 1; DEC-03 Section 1,confusable

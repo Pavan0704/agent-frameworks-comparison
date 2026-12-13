@@ -1,0 +1,5 @@
+framework,runs,mean_elapsed_seconds,std_elapsed_seconds,mean_exact_match_citation_precision,mean_citation_presence_proxy,answer_correctness_human_review,completion_rate,unsupported_claims_reported,mean_input_tokens,mean_output_tokens,mean_estimated_cost_usd,errors
+autogen,20,0.015963204998115543,0.04772590113868876,1.0,1.0,,1.0,0,,,,0
+crewai,20,0.28033254000038144,1.1646616699895562,1.0,1.0,,1.0,0,,,,0
+deepagents,20,0.043027220000658416,0.09594747765555156,1.0,1.0,,1.0,0,,,,0
+langgraph,20,0.06826019999934943,0.2957357056076698,1.0,1.0,,1.0,0,,,,0

@@ -1,0 +1,6 @@
+corpus: data/sources
+questions: data/questions.json
+repeats: 1
+frameworks: [langgraph, deepagents, crewai, autogen]
+output: results/framework-native-offline.jsonl
+execution_mode: deterministic_offline
