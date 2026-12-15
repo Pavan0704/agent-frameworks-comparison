@@ -15,7 +15,7 @@ Run: 20 fixed questions, one repeat per framework, Python 3.11.13, pinned depend
 | CrewAI | 1.15.51 | 20 | 0.2803 | 1.1647 | 100% | 100% | 100% |
 | AutoGen AgentChat | 0.7.5 | 20 | 0.0160 | 0.0477 | 100% | 100% | 100% |
 
-Input/output tokens and estimated cost are unavailable because the workflow makes no model calls. `answer_correctness_human_review` is missing for every run by design; complete [human-review.csv](human-review.csv) using the [scoring rubric](scoring-rubric.md). The exact quote match metric checks only that cited text occurs in the named file. It does not evaluate whether the quote supports the claim. The citation presence figure is a simple proxy, not claim-level coverage.
+Input/output tokens and estimated cost are unavailable because the workflow makes no model calls. An AI-assisted rubric audit of the 20 unique deterministic answers is recorded in [rubric-review.csv](rubric-review.csv), with method and limitations in [rubric-review.md](rubric-review.md). The same outputs are repeated for each adapter, so the scores are repeated rather than independent framework evaluations. This audit is not an independent human review. The exact quote match metric checks only that cited text occurs in the named file. It does not by itself evaluate whether the quote supports the claim. The citation presence figure is a simple proxy, not claim-level coverage.
 
 The recorded elapsed time includes the framework adapter call and deterministic workflow. The first call can include import and initialization cost, which contributes to the high variation. These are descriptive local measurements from one run, not a significance test or a general performance ranking.
 
@@ -24,3 +24,4 @@ The raw records are in [framework-native-offline-final-2026-12-12.jsonl](../resu
 ## Interpretation and limitations
 
 This compares a narrow offline orchestration path, not model accuracy or production readiness. The shared lexical selector can miss evidence or return incomplete answers; manual review is still needed. Deep Agents shares LangGraph infrastructure, so the pair is not an independent systems comparison. AutoGen is archived and unsupported; treat it as a historical learning target only. Model outputs can be wrong even when they cite sources.
+
