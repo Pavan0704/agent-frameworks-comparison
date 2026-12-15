@@ -2,6 +2,10 @@
 
 This portfolio project is an offline-first research assistant benchmark. It uses a small self-authored corpus, fixed questions, exact quote citations, and a shared Pydantic result schema. Each native adapter invokes its framework orchestration API around the same deterministic evidence workflow. This compares integration shape and local orchestration overhead; it does not compare language-model answer quality.
 
+## Live demo
+
+Try the [public Streamlit demo](https://agent-frameworks-comparison-zmkz4lmhx2spdjnxxu6kob.streamlit.app/). It runs the bundled offline workflow and saved comparison; it makes no LLM or web-search calls. The demo may sleep after long periods without traffic; see the [deployment notes](docs/deployment.md).
+
 ## Framework context
 
 - LangGraph is the lower-level orchestration runtime.
@@ -38,7 +42,7 @@ Run outputs are append-only and the CLI refuses to overwrite an existing output 
 
 ## Evaluation design
 
-The fixed set of 20 questions covers direct facts, cross-document facts, unknown answers, confusing facts, and citation checks. `data/answer_key.csv` records expected answer criteria and evidence anchors. The offline selector ranks supplied sections by token overlap and returns exact quotes. Citation verification checks that quote strings occur in the named document. This simple deterministic baseline is deliberately transparent and has known weaknesses: lexical overlap can select irrelevant passages, it does not assess semantic entailment, and it may return incomplete answers. `summarize` writes a runtime/citation-proxy CSV, a runtime plot, and a blank human review sheet. Follow [the rubric](reports/scoring-rubric.md) to score answer correctness and semantic citation quality. No statistical claims are justified by this small synthetic benchmark.
+The fixed set of 20 questions covers direct facts, cross-document facts, unknown answers, confusing facts, and citation checks. `data/answer_key.csv` records expected answer criteria and evidence anchors. The offline selector ranks supplied sections by token overlap and returns exact quotes. Citation verification checks that quote strings occur in the named document. This simple deterministic baseline is deliberately transparent and has known weaknesses: lexical overlap can select irrelevant passages, it does not assess semantic entailment, and it may return incomplete answers. `summarize` writes a runtime/citation-proxy CSV, a runtime plot, and a blank human review sheet. The saved answers also have an [AI-assisted rubric audit](reports/rubric-review.md) and [score sheet](reports/rubric-review.csv); this is not an independent human review. Keep the blank [human-review sheet](reports/human-review.csv) for independent review. Follow [the rubric](reports/scoring-rubric.md) to score answer correctness and semantic citation quality. No statistical claims are justified by this small synthetic benchmark.
 
 The final offline run and its measured results are documented in [reports/comparison.md](reports/comparison.md). Raw JSONL, summary CSV, runtime figure, and blank review sheet are saved under `results/` and `reports/`.
 
