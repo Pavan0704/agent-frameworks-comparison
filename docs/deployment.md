@@ -2,9 +2,10 @@
 
 ## Current status
 
-The Streamlit app and deployment instructions are prepared, but the app has not yet been
-published to Streamlit Community Cloud. No live app URL is currently recorded in this
-repository. Publishing requires creating the public app from the connected hosting account.
+The public Streamlit Community Cloud app is live at
+https://agent-frameworks-comparison-zmkz4lmhx2spdjnxxu6kob.streamlit.app/ . The
+fixed-question flow, custom-question flow, and saved comparison tab were checked after
+deployment on 2026-12-15.
 
 The interactive portfolio demo is a Streamlit app at
 `src/agent_benchmark/demo.py`. It runs the existing deterministic offline workflow and
