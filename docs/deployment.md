@@ -1,5 +1,11 @@
 # Public demo deployment
 
+## Current status
+
+The Streamlit app and deployment instructions are prepared, but the app has not yet been
+published to Streamlit Community Cloud. No live app URL is currently recorded in this
+repository. Publishing requires creating the public app from the connected hosting account.
+
 The interactive portfolio demo is a Streamlit app at
 `src/agent_benchmark/demo.py`. It runs the existing deterministic offline workflow and
 shows the saved native-adapter comparison. It has no LLM, web-search, secret, or API-key
@@ -31,3 +37,4 @@ for the current hibernation behavior.
 
 No secrets need to be configured. Do not add credentials or private documents to this
 public demo.
+
